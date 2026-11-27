@@ -52,7 +52,7 @@ Both options result in three languages: Go (CLI) + Python (agent runtime) + TS (
 
 ### No framework demonstration goal
 
-One argument for TS was proving out EventPattern/ActorPattern concepts in TypeScript for future use at DealBrain. But stack-bench's backend is mostly thin CRUD and job dispatch — not complex enough to meaningfully exercise those patterns. DealBrain itself, with its full business domain, is a better proving ground if/when TS patterns are needed.
+One argument for TS was proving out EventPattern/ActorPattern concepts in TypeScript for future use in a larger work app. But stack-bench's backend is mostly thin CRUD and job dispatch — not complex enough to meaningfully exercise those patterns. That app itself, with its full business domain, is a better proving ground if/when TS patterns are needed.
 
 ### If the agent runtime ever needs to be language-agnostic
 

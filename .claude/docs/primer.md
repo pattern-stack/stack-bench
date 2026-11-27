@@ -4,7 +4,7 @@
 
 ## What Is This
 
-A personal dev tooling platform for orchestrating AI agents, managing conversations, and stacking PRs. Built by Dug, who also leads a 4-person eng team at work (dealbrain, TypeScript/React). The platform started in Python (agentic-patterns) and is being considered for a full or partial port to TypeScript.
+A personal dev tooling platform for orchestrating AI agents, managing conversations, and stacking PRs. Built by Dug, who also leads a 4-person eng team at work (TypeScript/React). The platform started in Python (agentic-patterns) and is being considered for a full or partial port to TypeScript.
 
 ## Origin Story
 

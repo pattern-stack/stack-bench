@@ -43,7 +43,7 @@ build/
 screenshots/
 
 # Cloned reference repos
-dealbrain/
+reference-app/
 
 # IDE / OS
 .DS_Store

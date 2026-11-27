@@ -21,7 +21,7 @@ TypeScript backend is removed. The TS `apps/api` (Hono + Drizzle conversations/m
 - Pattern-stack is battle-tested (EventPattern state machines, job queue with DatabaseBackend, introspective codegen)
 - Codegen-patterns (TS) is untested
 - Three languages regardless: Go (CLI) + Python (backend + agents) + TS (React frontend)
-- The TS framework demonstration goal is better served by DealBrain's full business domain, not stack-bench's thin CRUD
+- The TS framework demonstration goal is better served by a larger app with a full business domain, not stack-bench's thin CRUD
 
 ### Frontend: React (TypeScript) — unchanged
 

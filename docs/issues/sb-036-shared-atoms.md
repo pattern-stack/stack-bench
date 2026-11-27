@@ -15,7 +15,7 @@ created: 2026-03-21
 
 ## Summary
 
-Port the core atom components from dealbrain2's component library into stack-bench. Keep the structure and API surface, completely restyle with the new dark design system. These are generic, reusable primitives — no domain knowledge.
+Port the core atom components from a reference app's component library into stack-bench. Keep the structure and API surface, completely restyle with the new dark design system. These are generic, reusable primitives — no domain knowledge.
 
 ## Scope
 
@@ -29,7 +29,7 @@ What's in:
 What's out:
 - Domain-specific components (StatusBadge, DiffBadge — those are SB-037/039)
 - Form inputs, modals, tooltips
-- Dealbrain's monochromatic color scheme — we use semantic colors
+- The reference app's monochromatic color scheme — we use semantic colors
 
 ## Implementation
 
@@ -42,7 +42,7 @@ app/frontend/src/components/atoms/
     index.ts
   Icon/
     Icon.tsx
-    icons/                             # SVG files (subset from dealbrain)
+    icons/                             # SVG files (subset from the reference app)
     index.ts
   Button/
     Button.tsx
@@ -63,9 +63,9 @@ app/frontend/src/components/atoms/
 - [ ] Badge renders all color variants on dark background
 - [ ] Collapsible animates open/close
 - [ ] Tab shows active state with accent bottom border
-- [ ] No dealbrain-specific styling (orange brand, Figtree font, light theme tokens)
+- [ ] No reference-app styling (orange brand, Figtree font, light theme tokens)
 
 ## Notes
 
-Source reference: `/Users/dug/Projects/dealbrain2/apps/frontend/src/components/atoms/`
+Source reference: the reference app's `apps/frontend/src/components/atoms/`
 Styling approach: Tailwind 4 utility classes + CVA for variants, referencing CSS custom properties from SB-035 design tokens.
