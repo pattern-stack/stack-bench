@@ -4,7 +4,7 @@
 
 ## What Is This
 
-A personal dev tooling platform for orchestrating AI agents, managing conversations, and stacking PRs. Built by Dug, who also leads a 4-person eng team at work (dealbrain, TypeScript/React). The platform started in Python (agentic-patterns) and is being considered for a full or partial port to TypeScript.
+A personal dev tooling platform for orchestrating AI agents, managing conversations, and stacking PRs. The platform started in Python (agentic-patterns) and is being considered for a full or partial port to TypeScript.
 
 ## Origin Story
 
@@ -33,7 +33,7 @@ Late night session on 2026-03-13 (agentic-patterns session `bd8183e7`). Key disc
 
 ### Arguments for porting to TypeScript
 
-- **Team alignment**: 4-person eng team at work uses TypeScript/React — porting shows them the pattern-stack dev style (Pattern class, EventPattern, etc.) in a language they know
+- **Audience**: many developers work in TypeScript/React — porting shows them the pattern-stack dev style (Pattern class, EventPattern, etc.) in a language they know
 - **Unified stack**: Frontend (React) + backend (Hono/Bun) + CLI all in one language, one runtime
 - **Bun is fast**: No build step, runs .ts directly, faster startup than Python
 - **Codegen already targets TS**: The codegen package generates NestJS/Drizzle/React code — eating your own dogfood
